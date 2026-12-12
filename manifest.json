@@ -1,0 +1,38 @@
+{
+  "id": "soundcloud",
+  "name": "SoundCloud and links",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Finds songs on SoundCloud with yt-dlp and downloads them. In Manual Search you can also paste a link from SoundCloud, Bandcamp, Aparat or any other page yt-dlp understands.",
+  "repository": "https://github.com/Hesamsamani/aurral-soundcloud",
+  "uses": ["soundcloud.com", "yt-dlp inside Aurral", "Links you paste"],
+  "settings": [
+    {
+      "key": "manualOnly",
+      "label": "Only use pasted links",
+      "type": "boolean",
+      "help": "Off: Aurral also searches SoundCloud by itself for every missing song. On: the plugin only works when you paste a link in Manual Search."
+    },
+    {
+      "key": "maxResults",
+      "label": "Results per search",
+      "type": "number",
+      "placeholder": "10",
+      "help": "How many SoundCloud results to look at for each song (1 to 25). Default 10."
+    }
+  ],
+  "test": true,
+  "actions": [],
+  "events": [],
+  "priority": 60,
+  "downloadSource": {
+    "input": {
+      "label": "Link (SoundCloud, Bandcamp, Aparat ...)",
+      "placeholder": "https://soundcloud.com/..."
+    }
+  },
+  "importList": null,
+  "radio": false,
+  "schedule": null,
+  "apiAccess": false
+}
